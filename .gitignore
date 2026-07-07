@@ -1,0 +1,31 @@
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+__pycache__/
+*.py[cod]
+*.log
+*.swp
+*.swo
+*~
+.env
+.env.*
+.venv/
+venv/
+~$*.xlsx
+
+# Operational data should stay local by default.
+data/inputs/**/*
+data/reference/**/*
+data/runtime/**/*
+
+# Keep committed directory scaffolding.
+!data/inputs/
+!data/inputs/**/
+!data/inputs/**/.gitkeep
+!data/reference/
+!data/reference/**/
+!data/reference/**/.gitkeep
+!data/runtime/
+!data/runtime/**/
+!data/runtime/**/.gitkeep
