@@ -1,28 +1,28 @@
 # AutoReplyOps
 
-AI Customer Service Workflow Engine.
+AI 客服工作流引擎。
 
-## Current Scope
+## 当前范围
 
-This repository currently contains the project architecture baseline and the initial data asset layout for:
+当前仓库主要包含以下内容的架构基线与初始数据资产结构：
 
-- workflow-oriented customer service automation
-- configuration-driven business rules and decisioning
-- knowledge and template asset management
-- future multi-channel input ingestion
+- 面向工作流的客服自动化
+- 配置驱动的业务规则与决策机制
+- 知识资产与回复模板管理
+- 面向未来的多渠道输入接入能力
 
-## Repository Layout
+## 仓库结构
 
 ```text
-docs/   # active architecture docs, specs, ADRs, and release snapshots
-data/   # data assets, knowledge sources, and runtime directory scaffolding
+docs/   # 当前生效的架构文档、专题规范、ADR 与版本快照
+data/   # 数据资产、知识源文件与运行时目录骨架
 ```
 
-## Start Here
+## 从这里开始
 
-- [Documentation Hub](./docs/README.md)
-- [Data Directory Guide](./data/README.md)
+- [文档总入口](./docs/README.md)
+- [数据目录说明](./data/README.md)
 
-## Status
+## 当前状态
 
-The repository is currently in the documentation-first stage. The main focus is to lock down architecture, specs, and data boundaries before implementation begins.
+当前仓库仍处于文档先行阶段，重点是在正式开始实现之前先固化架构、规范和数据边界。
